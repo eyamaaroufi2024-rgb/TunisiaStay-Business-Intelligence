@@ -1,0 +1,1201 @@
+﻿cle_client;id_client;pays_origine;segment
+1;1;Tunisie;Individuel
+2;2;Allemagne;Individuel
+3;3;Allemagne;Individuel
+4;4;Allemagne;Agence de voyage
+5;5;Russie;Agence de voyage
+6;6;Russie;Individuel
+7;7;France;Entreprise
+8;8;Tunisie;Individuel
+9;9;France;Entreprise
+10;10;Italie;Entreprise
+11;11;Tunisie;Individuel
+12;12;Tunisie;Individuel
+13;13;Algérie;Individuel
+14;14;Algérie;Individuel
+15;15;Tunisie;Individuel
+16;16;Tunisie;Individuel
+17;17;Tunisie;Individuel
+18;18;Tunisie;Individuel
+19;19;France;Individuel
+20;20;Allemagne;Individuel
+21;21;Royaume-Uni;Agence de voyage
+22;22;France;Individuel
+23;23;Algérie;Individuel
+24;24;Algérie;Individuel
+25;25;France;Individuel
+26;26;Allemagne;Individuel
+27;27;Russie;Agence de voyage
+28;28;Russie;Entreprise
+29;29;France;Individuel
+30;30;Italie;Agence de voyage
+31;31;France;Individuel
+32;32;Italie;Individuel
+33;33;France;Individuel
+34;34;Libye;Agence de voyage
+35;35;Tunisie;Individuel
+36;36;Tunisie;Individuel
+37;37;Algérie;Agence de voyage
+38;38;Tunisie;Individuel
+39;39;France;Agence de voyage
+40;40;Algérie;Agence de voyage
+41;41;France;Individuel
+42;42;France;Agence de voyage
+43;43;Italie;Agence de voyage
+44;44;Tunisie;Entreprise
+45;45;Tunisie;Individuel
+46;46;Italie;Individuel
+47;47;Royaume-Uni;Individuel
+48;48;Algérie;Agence de voyage
+49;49;Algérie;Individuel
+50;50;Royaume-Uni;Agence de voyage
+51;51;Allemagne;Individuel
+52;52;Tunisie;Agence de voyage
+53;53;France;Individuel
+54;54;France;Individuel
+55;55;Italie;Entreprise
+56;56;Algérie;Individuel
+57;57;Tunisie;Individuel
+58;58;Algérie;Individuel
+59;59;Italie;Agence de voyage
+60;60;Tunisie;Agence de voyage
+61;61;Royaume-Uni;Individuel
+62;62;Tunisie;Agence de voyage
+63;63;Algérie;Individuel
+64;64;France;Individuel
+65;65;Allemagne;Entreprise
+66;66;Tunisie;Individuel
+67;67;Tunisie;Agence de voyage
+68;68;France;Entreprise
+69;69;Libye;Entreprise
+70;70;Italie;Individuel
+71;71;Libye;Individuel
+72;72;France;Individuel
+73;73;France;Individuel
+74;74;France;Individuel
+75;75;Tunisie;Agence de voyage
+76;76;France;Individuel
+77;77;Allemagne;Individuel
+78;78;France;Entreprise
+79;79;Tunisie;Individuel
+80;80;Tunisie;Agence de voyage
+81;81;France;Entreprise
+82;82;Allemagne;Agence de voyage
+83;83;France;Individuel
+84;84;Tunisie;Individuel
+85;85;France;Individuel
+86;86;Russie;Individuel
+87;87;Allemagne;Agence de voyage
+88;88;France;Agence de voyage
+89;89;France;Agence de voyage
+90;90;France;Individuel
+91;91;Allemagne;Individuel
+92;92;Tunisie;Individuel
+93;93;Royaume-Uni;Individuel
+94;94;France;Individuel
+95;95;Algérie;Entreprise
+96;96;Tunisie;Agence de voyage
+97;97;France;Individuel
+98;98;Tunisie;Individuel
+99;99;Tunisie;Individuel
+100;100;Algérie;Agence de voyage
+101;101;Algérie;Entreprise
+102;102;Algérie;Individuel
+103;103;France;Entreprise
+104;104;Italie;Individuel
+105;105;Libye;Entreprise
+106;106;Allemagne;Individuel
+107;107;France;Individuel
+108;108;Libye;Agence de voyage
+109;109;Tunisie;Entreprise
+110;110;Tunisie;Agence de voyage
+111;111;Tunisie;Individuel
+112;112;Libye;Individuel
+113;113;Tunisie;Agence de voyage
+114;114;France;Agence de voyage
+115;115;Allemagne;Agence de voyage
+116;116;France;Individuel
+117;117;Italie;Entreprise
+118;118;Tunisie;Entreprise
+119;119;Algérie;Agence de voyage
+120;120;Allemagne;Individuel
+121;121;Tunisie;Individuel
+122;122;France;Individuel
+123;123;France;Agence de voyage
+124;124;Tunisie;Inconnu
+125;125;Tunisie;Entreprise
+126;126;Tunisie;Individuel
+127;127;France;Individuel
+128;128;Italie;Individuel
+129;129;France;Individuel
+130;130;Italie;Individuel
+131;131;Royaume-Uni;Individuel
+132;132;Tunisie;Individuel
+133;133;Italie;Individuel
+134;134;France;Agence de voyage
+135;135;Allemagne;Individuel
+136;136;Libye;Individuel
+137;137;Allemagne;Individuel
+138;138;Algérie;Individuel
+139;139;Tunisie;Individuel
+140;140;Tunisie;Agence de voyage
+141;141;Italie;Individuel
+142;142;Allemagne;Entreprise
+143;143;Tunisie;Individuel
+144;144;Libye;Agence de voyage
+145;145;Libye;Agence de voyage
+146;146;Tunisie;Individuel
+147;147;Algérie;Entreprise
+148;148;Russie;Individuel
+149;149;Allemagne;Individuel
+150;150;Royaume-Uni;Individuel
+151;151;Tunisie;Entreprise
+152;152;Tunisie;Individuel
+153;153;France;Individuel
+154;154;Tunisie;Agence de voyage
+155;155;Russie;Individuel
+156;156;Tunisie;Agence de voyage
+157;157;Allemagne;Entreprise
+158;158;Tunisie;Agence de voyage
+159;159;Tunisie;Individuel
+160;160;Libye;Agence de voyage
+161;161;Algérie;Inconnu
+162;162;France;Individuel
+163;163;Italie;Individuel
+164;164;Libye;Individuel
+165;165;Allemagne;Agence de voyage
+166;166;Libye;Individuel
+167;167;Algérie;Agence de voyage
+168;168;Tunisie;Individuel
+169;169;Tunisie;Agence de voyage
+170;170;Allemagne;Individuel
+171;171;France;Individuel
+172;172;Allemagne;Individuel
+173;173;Algérie;Individuel
+174;174;France;Agence de voyage
+175;175;Allemagne;Inconnu
+176;176;France;Agence de voyage
+177;177;Algérie;Entreprise
+178;178;Tunisie;Individuel
+179;179;Russie;Agence de voyage
+180;180;Allemagne;Individuel
+181;181;France;Individuel
+182;182;France;Agence de voyage
+183;183;Tunisie;Individuel
+184;184;Royaume-Uni;Individuel
+185;185;Allemagne;Individuel
+186;186;Allemagne;Agence de voyage
+187;187;Tunisie;Agence de voyage
+188;188;Allemagne;Entreprise
+189;189;Tunisie;Individuel
+190;190;France;Agence de voyage
+191;191;Algérie;Individuel
+192;192;Algérie;Entreprise
+193;193;Tunisie;Individuel
+194;194;Allemagne;Agence de voyage
+195;195;Royaume-Uni;Agence de voyage
+196;196;Allemagne;Individuel
+197;197;Tunisie;Agence de voyage
+198;198;Tunisie;Individuel
+199;199;Tunisie;Individuel
+200;200;France;Agence de voyage
+201;201;Tunisie;Entreprise
+202;202;Libye;Individuel
+203;203;Russie;Individuel
+204;204;Russie;Individuel
+205;205;Algérie;Individuel
+206;206;Allemagne;Individuel
+207;207;Italie;Individuel
+208;208;France;Individuel
+209;209;Tunisie;Individuel
+210;210;Russie;Individuel
+211;211;Tunisie;Individuel
+212;212;Tunisie;Individuel
+213;213;Libye;Agence de voyage
+214;214;Allemagne;Individuel
+215;215;Algérie;Individuel
+216;216;Algérie;Individuel
+217;217;France;Individuel
+218;218;Tunisie;Agence de voyage
+219;219;Allemagne;Individuel
+220;220;Russie;Agence de voyage
+221;221;Allemagne;Individuel
+222;222;Royaume-Uni;Individuel
+223;223;Royaume-Uni;Individuel
+224;224;Algérie;Individuel
+225;225;Tunisie;Individuel
+226;226;Royaume-Uni;Agence de voyage
+227;227;Italie;Individuel
+228;228;Libye;Agence de voyage
+229;229;Tunisie;Individuel
+230;230;Royaume-Uni;Agence de voyage
+231;231;Algérie;Individuel
+232;232;Algérie;Individuel
+233;233;Tunisie;Agence de voyage
+234;234;Libye;Individuel
+235;235;Libye;Agence de voyage
+236;236;Tunisie;Agence de voyage
+237;237;Tunisie;Individuel
+238;238;Algérie;Individuel
+239;239;Tunisie;Agence de voyage
+240;240;France;Individuel
+241;241;Libye;Individuel
+242;242;Allemagne;Individuel
+243;243;Libye;Entreprise
+244;244;Tunisie;Agence de voyage
+245;245;Italie;Entreprise
+246;246;Allemagne;Individuel
+247;247;Allemagne;Individuel
+248;248;Tunisie;Agence de voyage
+249;249;Allemagne;Agence de voyage
+250;250;France;Entreprise
+251;251;Royaume-Uni;Agence de voyage
+252;252;Tunisie;Individuel
+253;253;Allemagne;Agence de voyage
+254;254;France;Individuel
+255;255;Russie;Individuel
+256;256;Italie;Individuel
+257;257;Allemagne;Individuel
+258;258;Italie;Agence de voyage
+259;259;Allemagne;Entreprise
+260;260;Tunisie;Individuel
+261;261;Tunisie;Agence de voyage
+262;262;France;Agence de voyage
+263;263;Royaume-Uni;Agence de voyage
+264;264;Libye;Individuel
+265;265;Royaume-Uni;Individuel
+266;266;Russie;Inconnu
+267;267;Libye;Individuel
+268;268;France;Individuel
+269;269;Tunisie;Agence de voyage
+270;270;Libye;Entreprise
+271;271;Italie;Agence de voyage
+272;272;Russie;Agence de voyage
+273;273;Algérie;Agence de voyage
+274;274;Royaume-Uni;Agence de voyage
+275;275;Tunisie;Agence de voyage
+276;276;France;Agence de voyage
+277;277;France;Individuel
+278;278;Tunisie;Individuel
+279;279;Italie;Entreprise
+280;280;Italie;Individuel
+281;281;Royaume-Uni;Entreprise
+282;282;Tunisie;Entreprise
+283;283;Algérie;Agence de voyage
+284;284;Tunisie;Individuel
+285;285;Tunisie;Individuel
+286;286;Allemagne;Agence de voyage
+287;287;Algérie;Individuel
+288;288;Algérie;Individuel
+289;289;Tunisie;Individuel
+290;290;France;Inconnu
+291;291;Allemagne;Individuel
+292;292;Tunisie;Individuel
+293;293;Allemagne;Individuel
+294;294;Allemagne;Individuel
+295;295;Allemagne;Agence de voyage
+296;296;Russie;Agence de voyage
+297;297;France;Agence de voyage
+298;298;Russie;Entreprise
+299;299;Allemagne;Individuel
+300;300;France;Individuel
+301;301;Tunisie;Individuel
+302;302;Italie;Entreprise
+303;303;France;Agence de voyage
+304;304;Tunisie;Individuel
+305;305;France;Entreprise
+306;306;Allemagne;Individuel
+307;307;France;Individuel
+308;308;Libye;Agence de voyage
+309;309;Tunisie;Individuel
+310;310;Tunisie;Agence de voyage
+311;311;Algérie;Individuel
+312;312;Tunisie;Individuel
+313;313;France;Agence de voyage
+314;314;Italie;Individuel
+315;315;Royaume-Uni;Individuel
+316;316;Algérie;Entreprise
+317;317;Tunisie;Individuel
+318;318;France;Individuel
+319;319;France;Individuel
+320;320;Italie;Agence de voyage
+321;321;Tunisie;Agence de voyage
+322;322;Libye;Entreprise
+323;323;France;Individuel
+324;324;Algérie;Individuel
+325;325;Algérie;Agence de voyage
+326;326;Royaume-Uni;Individuel
+327;327;Algérie;Individuel
+328;328;Tunisie;Agence de voyage
+329;329;France;Individuel
+330;330;France;Inconnu
+331;331;Tunisie;Inconnu
+332;332;Royaume-Uni;Individuel
+333;333;Tunisie;Individuel
+334;334;France;Individuel
+335;335;Russie;Individuel
+336;336;Algérie;Individuel
+337;337;Italie;Entreprise
+338;338;Tunisie;Agence de voyage
+339;339;Algérie;Entreprise
+340;340;France;Inconnu
+341;341;Russie;Individuel
+342;342;Royaume-Uni;Agence de voyage
+343;343;Algérie;Agence de voyage
+344;344;Russie;Agence de voyage
+345;345;Libye;Individuel
+346;346;Tunisie;Inconnu
+347;347;Allemagne;Individuel
+348;348;Russie;Agence de voyage
+349;349;Tunisie;Individuel
+350;350;Algérie;Agence de voyage
+351;351;Tunisie;Individuel
+352;352;France;Individuel
+353;353;Libye;Individuel
+354;354;France;Individuel
+355;355;Russie;Entreprise
+356;356;France;Entreprise
+357;357;Italie;Agence de voyage
+358;358;Tunisie;Inconnu
+359;359;France;Agence de voyage
+360;360;Royaume-Uni;Individuel
+361;361;Algérie;Individuel
+362;362;Libye;Individuel
+363;363;France;Individuel
+364;364;Allemagne;Inconnu
+365;365;Algérie;Individuel
+366;366;France;Individuel
+367;367;Algérie;Individuel
+368;368;Allemagne;Individuel
+369;369;France;Individuel
+370;370;Allemagne;Individuel
+371;371;Allemagne;Individuel
+372;372;Algérie;Individuel
+373;373;Libye;Agence de voyage
+374;374;Algérie;Individuel
+375;375;Royaume-Uni;Individuel
+376;376;Russie;Individuel
+377;377;Tunisie;Individuel
+378;378;Algérie;Agence de voyage
+379;379;Italie;Agence de voyage
+380;380;Allemagne;Individuel
+381;381;Tunisie;Individuel
+382;382;Russie;Agence de voyage
+383;383;Libye;Entreprise
+384;384;France;Individuel
+385;385;France;Individuel
+386;386;Tunisie;Individuel
+387;387;France;Entreprise
+388;388;France;Individuel
+389;389;Tunisie;Agence de voyage
+390;390;Tunisie;Agence de voyage
+391;391;Tunisie;Agence de voyage
+392;392;Tunisie;Individuel
+393;393;France;Individuel
+394;394;Algérie;Agence de voyage
+395;395;Italie;Individuel
+396;396;Italie;Agence de voyage
+397;397;France;Agence de voyage
+398;398;Allemagne;Individuel
+399;399;Algérie;Individuel
+400;400;Tunisie;Agence de voyage
+401;401;Algérie;Individuel
+402;402;France;Individuel
+403;403;Allemagne;Individuel
+404;404;Royaume-Uni;Individuel
+405;405;Tunisie;Entreprise
+406;406;Tunisie;Agence de voyage
+407;407;France;Individuel
+408;408;Tunisie;Agence de voyage
+409;409;Russie;Agence de voyage
+410;410;Italie;Individuel
+411;411;Tunisie;Agence de voyage
+412;412;France;Agence de voyage
+413;413;Royaume-Uni;Individuel
+414;414;Tunisie;Agence de voyage
+415;415;Libye;Individuel
+416;416;France;Individuel
+417;417;Tunisie;Agence de voyage
+418;418;Royaume-Uni;Individuel
+419;419;Algérie;Entreprise
+420;420;France;Agence de voyage
+421;421;Tunisie;Agence de voyage
+422;422;Royaume-Uni;Individuel
+423;423;Tunisie;Agence de voyage
+424;424;Algérie;Entreprise
+425;425;Algérie;Agence de voyage
+426;426;France;Individuel
+427;427;Russie;Individuel
+428;428;Russie;Individuel
+429;429;Italie;Individuel
+430;430;Tunisie;Agence de voyage
+431;431;Russie;Entreprise
+432;432;Royaume-Uni;Agence de voyage
+433;433;Russie;Agence de voyage
+434;434;Royaume-Uni;Individuel
+435;435;Allemagne;Individuel
+436;436;Tunisie;Entreprise
+437;437;France;Individuel
+438;438;France;Individuel
+439;439;Allemagne;Individuel
+440;440;Libye;Individuel
+441;441;Libye;Agence de voyage
+442;442;France;Agence de voyage
+443;443;Libye;Individuel
+444;444;Tunisie;Inconnu
+445;445;France;Agence de voyage
+446;446;Italie;Individuel
+447;447;Algérie;Individuel
+448;448;Tunisie;Individuel
+449;449;Royaume-Uni;Entreprise
+450;450;Italie;Individuel
+451;451;Allemagne;Individuel
+452;452;France;Individuel
+453;453;Algérie;Individuel
+454;454;Tunisie;Individuel
+455;455;France;Entreprise
+456;456;France;Individuel
+457;457;Royaume-Uni;Agence de voyage
+458;458;Tunisie;Individuel
+459;459;Tunisie;Individuel
+460;460;Allemagne;Agence de voyage
+461;461;France;Agence de voyage
+462;462;Tunisie;Agence de voyage
+463;463;Allemagne;Agence de voyage
+464;464;Allemagne;Individuel
+465;465;Algérie;Individuel
+466;466;Algérie;Agence de voyage
+467;467;Algérie;Entreprise
+468;468;Italie;Agence de voyage
+469;469;Tunisie;Individuel
+470;470;Tunisie;Entreprise
+471;471;France;Individuel
+472;472;Tunisie;Agence de voyage
+473;473;Tunisie;Agence de voyage
+474;474;Algérie;Inconnu
+475;475;Tunisie;Individuel
+476;476;Italie;Entreprise
+477;477;Allemagne;Agence de voyage
+478;478;Libye;Agence de voyage
+479;479;Allemagne;Agence de voyage
+480;480;Russie;Individuel
+481;481;Allemagne;Entreprise
+482;482;Italie;Individuel
+483;483;Italie;Entreprise
+484;484;France;Agence de voyage
+485;485;Tunisie;Individuel
+486;486;Allemagne;Agence de voyage
+487;487;France;Entreprise
+488;488;Libye;Individuel
+489;489;France;Entreprise
+490;490;Allemagne;Individuel
+491;491;Tunisie;Individuel
+492;492;France;Individuel
+493;493;Tunisie;Entreprise
+494;494;France;Entreprise
+495;495;Russie;Individuel
+496;496;Italie;Agence de voyage
+497;497;France;Individuel
+498;498;France;Individuel
+499;499;Tunisie;Individuel
+500;500;France;Entreprise
+501;501;Russie;Individuel
+502;502;Tunisie;Agence de voyage
+503;503;Italie;Agence de voyage
+504;504;Algérie;Agence de voyage
+505;505;Royaume-Uni;Individuel
+506;506;Libye;Agence de voyage
+507;507;Tunisie;Agence de voyage
+508;508;Russie;Individuel
+509;509;Russie;Agence de voyage
+510;510;Tunisie;Individuel
+511;511;France;Individuel
+512;512;Tunisie;Inconnu
+513;513;Allemagne;Agence de voyage
+514;514;Royaume-Uni;Agence de voyage
+515;515;Libye;Individuel
+516;516;Algérie;Agence de voyage
+517;517;France;Individuel
+518;518;Tunisie;Agence de voyage
+519;519;Tunisie;Individuel
+520;520;Allemagne;Individuel
+521;521;France;Agence de voyage
+522;522;Italie;Agence de voyage
+523;523;Libye;Individuel
+524;524;Libye;Agence de voyage
+525;525;Tunisie;Individuel
+526;526;Algérie;Individuel
+527;527;Algérie;Entreprise
+528;528;Algérie;Individuel
+529;529;Allemagne;Agence de voyage
+530;530;Allemagne;Individuel
+531;531;Algérie;Entreprise
+532;532;Russie;Agence de voyage
+533;533;Tunisie;Individuel
+534;534;Tunisie;Agence de voyage
+535;535;Libye;Agence de voyage
+536;536;Allemagne;Entreprise
+537;537;Tunisie;Individuel
+538;538;Tunisie;Individuel
+539;539;Algérie;Individuel
+540;540;France;Agence de voyage
+541;541;Libye;Agence de voyage
+542;542;Russie;Individuel
+543;543;France;Individuel
+544;544;Italie;Individuel
+545;545;France;Agence de voyage
+546;546;Libye;Agence de voyage
+547;547;France;Individuel
+548;548;Tunisie;Individuel
+549;549;France;Agence de voyage
+550;550;Algérie;Agence de voyage
+551;551;Russie;Agence de voyage
+552;552;France;Individuel
+553;553;Allemagne;Individuel
+554;554;Royaume-Uni;Individuel
+555;555;Algérie;Individuel
+556;556;Tunisie;Entreprise
+557;557;Algérie;Individuel
+558;558;France;Individuel
+559;559;Tunisie;Agence de voyage
+560;560;France;Agence de voyage
+561;561;Russie;Entreprise
+562;562;Algérie;Individuel
+563;563;Algérie;Agence de voyage
+564;564;Allemagne;Agence de voyage
+565;565;Royaume-Uni;Individuel
+566;566;France;Individuel
+567;567;Tunisie;Individuel
+568;568;France;Individuel
+569;569;Tunisie;Individuel
+570;570;Allemagne;Agence de voyage
+571;571;Royaume-Uni;Entreprise
+572;572;France;Individuel
+573;573;France;Agence de voyage
+574;574;Italie;Individuel
+575;575;Libye;Individuel
+576;576;Tunisie;Entreprise
+577;577;Russie;Agence de voyage
+578;578;Algérie;Individuel
+579;579;Tunisie;Individuel
+580;580;Tunisie;Entreprise
+581;581;Tunisie;Inconnu
+582;582;Russie;Individuel
+583;583;Libye;Individuel
+584;584;Russie;Entreprise
+585;585;Italie;Individuel
+586;586;Allemagne;Individuel
+587;587;Italie;Individuel
+588;588;France;Individuel
+589;589;Algérie;Individuel
+590;590;Algérie;Individuel
+591;591;Libye;Individuel
+592;592;Italie;Agence de voyage
+593;593;Royaume-Uni;Agence de voyage
+594;594;Tunisie;Individuel
+595;595;Tunisie;Individuel
+596;596;France;Entreprise
+597;597;Libye;Individuel
+598;598;France;Agence de voyage
+599;599;Russie;Agence de voyage
+600;600;Russie;Agence de voyage
+601;601;Allemagne;Agence de voyage
+602;602;Italie;Agence de voyage
+603;603;Algérie;Agence de voyage
+604;604;France;Individuel
+605;605;Libye;Agence de voyage
+606;606;Libye;Individuel
+607;607;Italie;Individuel
+608;608;Tunisie;Agence de voyage
+609;609;France;Individuel
+610;610;Allemagne;Individuel
+611;611;Libye;Individuel
+612;612;Russie;Agence de voyage
+613;613;Tunisie;Individuel
+614;614;Tunisie;Individuel
+615;615;Allemagne;Individuel
+616;616;France;Individuel
+617;617;France;Individuel
+618;618;France;Individuel
+619;619;Allemagne;Individuel
+620;620;Italie;Entreprise
+621;621;Libye;Individuel
+622;622;Allemagne;Individuel
+623;623;France;Individuel
+624;624;Allemagne;Individuel
+625;625;Algérie;Individuel
+626;626;Italie;Agence de voyage
+627;627;France;Individuel
+628;628;Tunisie;Individuel
+629;629;Tunisie;Agence de voyage
+630;630;Tunisie;Inconnu
+631;631;Allemagne;Individuel
+632;632;Tunisie;Individuel
+633;633;Russie;Individuel
+634;634;Allemagne;Individuel
+635;635;Libye;Entreprise
+636;636;Italie;Individuel
+637;637;Tunisie;Individuel
+638;638;France;Agence de voyage
+639;639;Russie;Agence de voyage
+640;640;Tunisie;Inconnu
+641;641;Tunisie;Agence de voyage
+642;642;Tunisie;Individuel
+643;643;France;Individuel
+644;644;Royaume-Uni;Individuel
+645;645;Royaume-Uni;Individuel
+646;646;France;Individuel
+647;647;Allemagne;Individuel
+648;648;France;Individuel
+649;649;Italie;Individuel
+650;650;Allemagne;Agence de voyage
+651;651;Allemagne;Individuel
+652;652;Libye;Individuel
+653;653;Allemagne;Agence de voyage
+654;654;Algérie;Individuel
+655;655;France;Individuel
+656;656;France;Agence de voyage
+657;657;Algérie;Individuel
+658;658;Tunisie;Individuel
+659;659;Italie;Agence de voyage
+660;660;Algérie;Individuel
+661;661;Tunisie;Individuel
+662;662;Libye;Individuel
+663;663;France;Individuel
+664;664;Tunisie;Individuel
+665;665;Libye;Individuel
+666;666;Italie;Entreprise
+667;667;Tunisie;Individuel
+668;668;Tunisie;Individuel
+669;669;Libye;Individuel
+670;670;Russie;Individuel
+671;671;Libye;Individuel
+672;672;Algérie;Agence de voyage
+673;673;Tunisie;Agence de voyage
+674;674;Tunisie;Entreprise
+675;675;Tunisie;Individuel
+676;676;Italie;Individuel
+677;677;Russie;Individuel
+678;678;Tunisie;Agence de voyage
+679;679;France;Agence de voyage
+680;680;Royaume-Uni;Individuel
+681;681;Russie;Individuel
+682;682;France;Entreprise
+683;683;Tunisie;Individuel
+684;684;Algérie;Individuel
+685;685;Libye;Individuel
+686;686;Tunisie;Entreprise
+687;687;Libye;Individuel
+688;688;Tunisie;Individuel
+689;689;Tunisie;Agence de voyage
+690;690;Algérie;Entreprise
+691;691;Tunisie;Agence de voyage
+692;692;Allemagne;Individuel
+693;693;Italie;Individuel
+694;694;Algérie;Agence de voyage
+695;695;Tunisie;Individuel
+696;696;Libye;Agence de voyage
+697;697;France;Individuel
+698;698;France;Individuel
+699;699;Italie;Agence de voyage
+700;700;Tunisie;Agence de voyage
+701;701;France;Entreprise
+702;702;France;Agence de voyage
+703;703;Tunisie;Individuel
+704;704;Algérie;Agence de voyage
+705;705;Tunisie;Agence de voyage
+706;706;France;Agence de voyage
+707;707;Libye;Individuel
+708;708;Tunisie;Individuel
+709;709;France;Inconnu
+710;710;Italie;Agence de voyage
+711;711;Algérie;Agence de voyage
+712;712;Tunisie;Individuel
+713;713;Tunisie;Individuel
+714;714;Algérie;Individuel
+715;715;Libye;Individuel
+716;716;Tunisie;Individuel
+717;717;France;Individuel
+718;718;France;Agence de voyage
+719;719;Allemagne;Individuel
+720;720;Algérie;Agence de voyage
+721;721;Italie;Individuel
+722;722;Russie;Individuel
+723;723;Algérie;Entreprise
+724;724;France;Individuel
+725;725;Italie;Individuel
+726;726;Royaume-Uni;Individuel
+727;727;Allemagne;Agence de voyage
+728;728;France;Individuel
+729;729;Algérie;Agence de voyage
+730;730;Tunisie;Individuel
+731;731;Allemagne;Agence de voyage
+732;732;Allemagne;Individuel
+733;733;Italie;Individuel
+734;734;Tunisie;Entreprise
+735;735;Tunisie;Agence de voyage
+736;736;France;Entreprise
+737;737;France;Entreprise
+738;738;Allemagne;Individuel
+739;739;Royaume-Uni;Individuel
+740;740;Tunisie;Entreprise
+741;741;Russie;Individuel
+742;742;Italie;Individuel
+743;743;Russie;Individuel
+744;744;France;Individuel
+745;745;Libye;Individuel
+746;746;Algérie;Individuel
+747;747;Algérie;Individuel
+748;748;Tunisie;Agence de voyage
+749;749;Allemagne;Individuel
+750;750;Algérie;Individuel
+751;751;Italie;Individuel
+752;752;Allemagne;Agence de voyage
+753;753;Allemagne;Individuel
+754;754;Royaume-Uni;Agence de voyage
+755;755;France;Agence de voyage
+756;756;Algérie;Agence de voyage
+757;757;Libye;Individuel
+758;758;Algérie;Individuel
+759;759;Allemagne;Individuel
+760;760;France;Individuel
+761;761;Tunisie;Individuel
+762;762;Italie;Individuel
+763;763;Libye;Entreprise
+764;764;Algérie;Agence de voyage
+765;765;Royaume-Uni;Individuel
+766;766;Libye;Individuel
+767;767;Royaume-Uni;Agence de voyage
+768;768;Libye;Individuel
+769;769;France;Individuel
+770;770;Algérie;Entreprise
+771;771;Libye;Individuel
+772;772;France;Individuel
+773;773;France;Individuel
+774;774;France;Individuel
+775;775;Tunisie;Agence de voyage
+776;776;France;Individuel
+777;777;Libye;Agence de voyage
+778;778;Algérie;Individuel
+779;779;Italie;Individuel
+780;780;France;Agence de voyage
+781;781;Russie;Agence de voyage
+782;782;Algérie;Individuel
+783;783;Italie;Agence de voyage
+784;784;Tunisie;Agence de voyage
+785;785;France;Individuel
+786;786;Tunisie;Individuel
+787;787;Tunisie;Inconnu
+788;788;Tunisie;Individuel
+789;789;Royaume-Uni;Entreprise
+790;790;France;Individuel
+791;791;Tunisie;Individuel
+792;792;Tunisie;Individuel
+793;793;Algérie;Individuel
+794;794;Algérie;Agence de voyage
+795;795;France;Individuel
+796;796;Russie;Agence de voyage
+797;797;Tunisie;Individuel
+798;798;Tunisie;Individuel
+799;799;Allemagne;Entreprise
+800;800;Tunisie;Individuel
+801;801;Italie;Agence de voyage
+802;802;Tunisie;Agence de voyage
+803;803;France;Agence de voyage
+804;804;Algérie;Agence de voyage
+805;805;Tunisie;Individuel
+806;806;Tunisie;Agence de voyage
+807;807;France;Individuel
+808;808;Algérie;Individuel
+809;809;Allemagne;Agence de voyage
+810;810;Russie;Entreprise
+811;811;Royaume-Uni;Individuel
+812;812;France;Agence de voyage
+813;813;Tunisie;Individuel
+814;814;France;Agence de voyage
+815;815;Algérie;Individuel
+816;816;Tunisie;Individuel
+817;817;Tunisie;Individuel
+818;818;Tunisie;Agence de voyage
+819;819;Allemagne;Entreprise
+820;820;Russie;Agence de voyage
+821;821;France;Individuel
+822;822;Tunisie;Individuel
+823;823;Libye;Individuel
+824;824;Royaume-Uni;Individuel
+825;825;France;Individuel
+826;826;Allemagne;Individuel
+827;827;Algérie;Individuel
+828;828;Algérie;Individuel
+829;829;Libye;Entreprise
+830;830;Algérie;Individuel
+831;831;Tunisie;Individuel
+832;832;France;Individuel
+833;833;Tunisie;Entreprise
+834;834;Tunisie;Individuel
+835;835;Tunisie;Agence de voyage
+836;836;Italie;Individuel
+837;837;Tunisie;Inconnu
+838;838;Allemagne;Inconnu
+839;839;Algérie;Individuel
+840;840;France;Individuel
+841;841;Algérie;Entreprise
+842;842;Royaume-Uni;Individuel
+843;843;Royaume-Uni;Individuel
+844;844;Tunisie;Individuel
+845;845;France;Individuel
+846;846;France;Individuel
+847;847;Italie;Agence de voyage
+848;848;France;Individuel
+849;849;France;Individuel
+850;850;Tunisie;Individuel
+851;851;Tunisie;Individuel
+852;852;Allemagne;Agence de voyage
+853;853;Tunisie;Agence de voyage
+854;854;Italie;Individuel
+855;855;Tunisie;Individuel
+856;856;Tunisie;Individuel
+857;857;Tunisie;Agence de voyage
+858;858;Russie;Agence de voyage
+859;859;Russie;Individuel
+860;860;Libye;Individuel
+861;861;Algérie;Agence de voyage
+862;862;Tunisie;Individuel
+863;863;France;Individuel
+864;864;Tunisie;Individuel
+865;865;Algérie;Entreprise
+866;866;Libye;Agence de voyage
+867;867;France;Agence de voyage
+868;868;France;Individuel
+869;869;Allemagne;Individuel
+870;870;Tunisie;Individuel
+871;871;Tunisie;Individuel
+872;872;Allemagne;Individuel
+873;873;Libye;Individuel
+874;874;Allemagne;Individuel
+875;875;Algérie;Agence de voyage
+876;876;Tunisie;Individuel
+877;877;Algérie;Individuel
+878;878;Tunisie;Individuel
+879;879;Tunisie;Individuel
+880;880;Tunisie;Individuel
+881;881;Tunisie;Entreprise
+882;882;Allemagne;Individuel
+883;883;Royaume-Uni;Individuel
+884;884;Tunisie;Entreprise
+885;885;Libye;Individuel
+886;886;Allemagne;Agence de voyage
+887;887;France;Agence de voyage
+888;888;Allemagne;Individuel
+889;889;France;Agence de voyage
+890;890;Allemagne;Agence de voyage
+891;891;Tunisie;Individuel
+892;892;Italie;Individuel
+893;893;Allemagne;Individuel
+894;894;Algérie;Individuel
+895;895;Tunisie;Individuel
+896;896;France;Individuel
+897;897;Tunisie;Individuel
+898;898;Tunisie;Individuel
+899;899;France;Entreprise
+900;900;Royaume-Uni;Agence de voyage
+901;901;Allemagne;Individuel
+902;902;Tunisie;Individuel
+903;903;France;Agence de voyage
+904;904;Tunisie;Individuel
+905;905;Algérie;Inconnu
+906;906;Tunisie;Agence de voyage
+907;907;Algérie;Individuel
+908;908;Libye;Agence de voyage
+909;909;France;Individuel
+910;910;France;Individuel
+911;911;Italie;Agence de voyage
+912;912;Tunisie;Individuel
+913;913;Royaume-Uni;Agence de voyage
+914;914;France;Individuel
+915;915;Algérie;Individuel
+916;916;France;Agence de voyage
+917;917;Russie;Individuel
+918;918;Tunisie;Agence de voyage
+919;919;Algérie;Individuel
+920;920;France;Individuel
+921;921;Tunisie;Agence de voyage
+922;922;Allemagne;Individuel
+923;923;Royaume-Uni;Individuel
+924;924;Tunisie;Entreprise
+925;925;Tunisie;Individuel
+926;926;Italie;Individuel
+927;927;France;Agence de voyage
+928;928;Italie;Individuel
+929;929;France;Individuel
+930;930;Tunisie;Agence de voyage
+931;931;Libye;Individuel
+932;932;Royaume-Uni;Agence de voyage
+933;933;Libye;Individuel
+934;934;Libye;Agence de voyage
+935;935;Italie;Agence de voyage
+936;936;Royaume-Uni;Entreprise
+937;937;Allemagne;Agence de voyage
+938;938;Tunisie;Agence de voyage
+939;939;Libye;Individuel
+940;940;Royaume-Uni;Individuel
+941;941;France;Agence de voyage
+942;942;Russie;Agence de voyage
+943;943;Allemagne;Agence de voyage
+944;944;Tunisie;Agence de voyage
+945;945;Algérie;Entreprise
+946;946;Allemagne;Agence de voyage
+947;947;Algérie;Individuel
+948;948;Libye;Individuel
+949;949;Royaume-Uni;Individuel
+950;950;Tunisie;Individuel
+951;951;Tunisie;Individuel
+952;952;Tunisie;Individuel
+953;953;Tunisie;Agence de voyage
+954;954;Allemagne;Individuel
+955;955;France;Agence de voyage
+956;956;Tunisie;Individuel
+957;957;Allemagne;Agence de voyage
+958;958;France;Individuel
+959;959;Tunisie;Individuel
+960;960;Tunisie;Individuel
+961;961;France;Agence de voyage
+962;962;Russie;Agence de voyage
+963;963;Tunisie;Individuel
+964;964;Libye;Individuel
+965;965;France;Agence de voyage
+966;966;France;Entreprise
+967;967;Russie;Agence de voyage
+968;968;Royaume-Uni;Individuel
+969;969;Algérie;Agence de voyage
+970;970;Libye;Agence de voyage
+971;971;France;Individuel
+972;972;Royaume-Uni;Agence de voyage
+973;973;France;Individuel
+974;974;Russie;Individuel
+975;975;Tunisie;Individuel
+976;976;Russie;Agence de voyage
+977;977;Russie;Entreprise
+978;978;Italie;Individuel
+979;979;Tunisie;Individuel
+980;980;Tunisie;Agence de voyage
+981;981;Italie;Individuel
+982;982;France;Individuel
+983;983;France;Individuel
+984;984;Algérie;Individuel
+985;985;Algérie;Individuel
+986;986;Italie;Individuel
+987;987;Allemagne;Agence de voyage
+988;988;Allemagne;Individuel
+989;989;Allemagne;Individuel
+990;990;France;Individuel
+991;991;Algérie;Inconnu
+992;992;Russie;Entreprise
+993;993;Algérie;Agence de voyage
+994;994;Tunisie;Agence de voyage
+995;995;Allemagne;Individuel
+996;996;Tunisie;Agence de voyage
+997;997;Russie;Agence de voyage
+998;998;Royaume-Uni;Entreprise
+999;999;Libye;Entreprise
+1000;1000;Royaume-Uni;Individuel
+1001;1001;Tunisie;Individuel
+1002;1002;Tunisie;Individuel
+1003;1003;France;Entreprise
+1004;1004;France;Individuel
+1005;1005;France;Inconnu
+1006;1006;Algérie;Agence de voyage
+1007;1007;Tunisie;Individuel
+1008;1008;Algérie;Agence de voyage
+1009;1009;Royaume-Uni;Agence de voyage
+1010;1010;Algérie;Agence de voyage
+1011;1011;Allemagne;Entreprise
+1012;1012;France;Agence de voyage
+1013;1013;Allemagne;Individuel
+1014;1014;France;Entreprise
+1015;1015;Libye;Individuel
+1016;1016;Algérie;Agence de voyage
+1017;1017;Tunisie;Agence de voyage
+1018;1018;France;Individuel
+1019;1019;Tunisie;Individuel
+1020;1020;Tunisie;Individuel
+1021;1021;Italie;Individuel
+1022;1022;Allemagne;Agence de voyage
+1023;1023;Algérie;Agence de voyage
+1024;1024;Italie;Individuel
+1025;1025;Libye;Agence de voyage
+1026;1026;France;Entreprise
+1027;1027;Tunisie;Individuel
+1028;1028;Algérie;Individuel
+1029;1029;France;Entreprise
+1030;1030;Allemagne;Individuel
+1031;1031;Libye;Entreprise
+1032;1032;Russie;Agence de voyage
+1033;1033;Italie;Agence de voyage
+1034;1034;France;Agence de voyage
+1035;1035;Allemagne;Individuel
+1036;1036;France;Individuel
+1037;1037;Russie;Individuel
+1038;1038;Algérie;Agence de voyage
+1039;1039;Russie;Individuel
+1040;1040;Italie;Agence de voyage
+1041;1041;Algérie;Individuel
+1042;1042;Libye;Individuel
+1043;1043;Russie;Agence de voyage
+1044;1044;Tunisie;Individuel
+1045;1045;France;Individuel
+1046;1046;Libye;Entreprise
+1047;1047;Tunisie;Individuel
+1048;1048;Tunisie;Individuel
+1049;1049;Tunisie;Agence de voyage
+1050;1050;Algérie;Agence de voyage
+1051;1051;Royaume-Uni;Individuel
+1052;1052;Libye;Agence de voyage
+1053;1053;Tunisie;Individuel
+1054;1054;Italie;Individuel
+1055;1055;Allemagne;Entreprise
+1056;1056;Algérie;Individuel
+1057;1057;France;Individuel
+1058;1058;France;Individuel
+1059;1059;Russie;Individuel
+1060;1060;Tunisie;Agence de voyage
+1061;1061;Algérie;Individuel
+1062;1062;Tunisie;Agence de voyage
+1063;1063;France;Entreprise
+1064;1064;Royaume-Uni;Agence de voyage
+1065;1065;France;Individuel
+1066;1066;Allemagne;Individuel
+1067;1067;Italie;Individuel
+1068;1068;France;Agence de voyage
+1069;1069;Algérie;Agence de voyage
+1070;1070;France;Individuel
+1071;1071;Algérie;Individuel
+1072;1072;France;Agence de voyage
+1073;1073;Allemagne;Individuel
+1074;1074;Allemagne;Agence de voyage
+1075;1075;Libye;Entreprise
+1076;1076;Tunisie;Individuel
+1077;1077;Russie;Agence de voyage
+1078;1078;Allemagne;Individuel
+1079;1079;Libye;Individuel
+1080;1080;Tunisie;Agence de voyage
+1081;1081;France;Individuel
+1082;1082;Allemagne;Agence de voyage
+1083;1083;France;Individuel
+1084;1084;Tunisie;Entreprise
+1085;1085;Tunisie;Agence de voyage
+1086;1086;France;Individuel
+1087;1087;Libye;Individuel
+1088;1088;Allemagne;Individuel
+1089;1089;Algérie;Individuel
+1090;1090;France;Individuel
+1091;1091;Royaume-Uni;Agence de voyage
+1092;1092;Allemagne;Individuel
+1093;1093;Tunisie;Agence de voyage
+1094;1094;Russie;Individuel
+1095;1095;Tunisie;Individuel
+1096;1096;Italie;Individuel
+1097;1097;France;Individuel
+1098;1098;France;Entreprise
+1099;1099;Tunisie;Individuel
+1100;1100;Libye;Individuel
+1101;1101;Algérie;Individuel
+1102;1102;Algérie;Individuel
+1103;1103;Tunisie;Entreprise
+1104;1104;Italie;Agence de voyage
+1105;1105;Royaume-Uni;Individuel
+1106;1106;Tunisie;Individuel
+1107;1107;Royaume-Uni;Entreprise
+1108;1108;Tunisie;Agence de voyage
+1109;1109;France;Entreprise
+1110;1110;Allemagne;Entreprise
+1111;1111;Libye;Individuel
+1112;1112;Italie;Entreprise
+1113;1113;Tunisie;Agence de voyage
+1114;1114;Tunisie;Individuel
+1115;1115;Tunisie;Individuel
+1116;1116;Tunisie;Individuel
+1117;1117;Tunisie;Agence de voyage
+1118;1118;France;Agence de voyage
+1119;1119;Tunisie;Agence de voyage
+1120;1120;Allemagne;Agence de voyage
+1121;1121;Algérie;Entreprise
+1122;1122;Allemagne;Agence de voyage
+1123;1123;France;Agence de voyage
+1124;1124;Allemagne;Entreprise
+1125;1125;Libye;Agence de voyage
+1126;1126;Tunisie;Individuel
+1127;1127;Tunisie;Agence de voyage
+1128;1128;Tunisie;Entreprise
+1129;1129;Allemagne;Agence de voyage
+1130;1130;Algérie;Individuel
+1131;1131;Tunisie;Individuel
+1132;1132;Libye;Agence de voyage
+1133;1133;Russie;Agence de voyage
+1134;1134;France;Agence de voyage
+1135;1135;Algérie;Individuel
+1136;1136;France;Agence de voyage
+1137;1137;Allemagne;Individuel
+1138;1138;Allemagne;Individuel
+1139;1139;Tunisie;Individuel
+1140;1140;Italie;Individuel
+1141;1141;Tunisie;Agence de voyage
+1142;1142;Tunisie;Individuel
+1143;1143;Tunisie;Individuel
+1144;1144;Royaume-Uni;Agence de voyage
+1145;1145;Algérie;Individuel
+1146;1146;France;Individuel
+1147;1147;France;Agence de voyage
+1148;1148;France;Agence de voyage
+1149;1149;France;Entreprise
+1150;1150;Tunisie;Individuel
+1151;1151;France;Agence de voyage
+1152;1152;France;Individuel
+1153;1153;Libye;Individuel
+1154;1154;Algérie;Individuel
+1155;1155;Tunisie;Individuel
+1156;1156;Algérie;Agence de voyage
+1157;1157;Tunisie;Agence de voyage
+1158;1158;Algérie;Individuel
+1159;1159;Libye;Individuel
+1160;1160;Tunisie;Agence de voyage
+1161;1161;France;Individuel
+1162;1162;Tunisie;Agence de voyage
+1163;1163;Algérie;Individuel
+1164;1164;Italie;Individuel
+1165;1165;Royaume-Uni;Entreprise
+1166;1166;Algérie;Agence de voyage
+1167;1167;Royaume-Uni;Agence de voyage
+1168;1168;Algérie;Individuel
+1169;1169;Allemagne;Agence de voyage
+1170;1170;Tunisie;Agence de voyage
+1171;1171;Allemagne;Agence de voyage
+1172;1172;France;Agence de voyage
+1173;1173;Italie;Inconnu
+1174;1174;Tunisie;Agence de voyage
+1175;1175;Algérie;Agence de voyage
+1176;1176;Tunisie;Individuel
+1177;1177;Libye;Agence de voyage
+1178;1178;France;Individuel
+1179;1179;Tunisie;Individuel
+1180;1180;France;Agence de voyage
+1181;1181;Libye;Agence de voyage
+1182;1182;France;Agence de voyage
+1183;1183;Algérie;Agence de voyage
+1184;1184;France;Individuel
+1185;1185;France;Individuel
+1186;1186;Russie;Individuel
+1187;1187;Italie;Individuel
+1188;1188;Tunisie;Agence de voyage
+1189;1189;France;Agence de voyage
+1190;1190;Tunisie;Individuel
+1191;1191;Tunisie;Individuel
+1192;1192;France;Agence de voyage
+1193;1193;Allemagne;Agence de voyage
+1194;1194;Allemagne;Individuel
+1195;1195;Allemagne;Individuel
+1196;1196;Allemagne;Agence de voyage
+1197;1197;Allemagne;Agence de voyage
+1198;1198;Algérie;Individuel
+1199;1199;Tunisie;Individuel
+1200;1200;France;Entreprise

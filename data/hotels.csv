@@ -1,0 +1,19 @@
+﻿id_hotel;nom_hotel;ville;etoiles
+1;Hôtel Le Palmier;Tunis;3
+2;Hôtel Salammbô;Djerba;3
+3;Hôtel Les Dunes;Monastir;4
+4;Hôtel Riadh Palms;Monastir;5
+5;Hôtel Marhaba Beach;Djerba;4
+6;Hôtel El Mouradi;Mahdia;5
+7;Hôtel Sidi Bou;Sousse;5
+8;Hôtel La Kasbah;Sousse;5
+9;Hôtel Oasis;Hammamet;3
+10;Hôtel Corail;Tozeur;4
+11;Hôtel Méditerranée;Tozeur;4
+12;Hôtel Les Orangers;Tunis;5
+13;Hôtel Carthage Resort;Sousse;3
+14;Hôtel Les Jasmins;Nabeul;4
+15;Hôtel Sahara;Mahdia;3
+16;Hôtel Thalasso Bleu;Monastir;4
+17;Hôtel Le Phare;Monastir;4
+18;Hôtel Zéphyr;Nabeul;3
